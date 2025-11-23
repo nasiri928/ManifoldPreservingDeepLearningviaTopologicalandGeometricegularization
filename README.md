@@ -123,7 +123,7 @@ pip install scanpy anndata
 pip install gtda-homology gtda-diagrams
 
 
-Usage
+##Usage
 
 All scripts are standard Python programs. From the repository root:
 
